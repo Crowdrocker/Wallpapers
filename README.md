@@ -1,1 +1,1 @@
-### Some wallpapers for everyong.
+### Some wallpapers for everyone.
